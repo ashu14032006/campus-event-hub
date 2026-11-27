@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A student project for finding and registering for sample campus events.">
+  <title>Campus Event Hub</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home">Campus Event Hub</a>
+    <nav aria-label="Main navigation">
+      <a href="#events">Events</a>
+      <a href="#about">About</a>
+      <a class="nav-button" href="#register">Register</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <p class="eyebrow">BENNETT UNIVERSITY · STUDENT PROJECT</p>
+      <h1>Find something happening on campus.</h1>
+      <p class="hero-copy">Browse sample workshops, talks, and activities. Search by name or choose a category to find an event.</p>
+      <a class="button" href="#events">Explore events</a>
+      <p class="demo-label">Demonstration project · Event details below are sample data.</p>
+    </section>
+
+    <section class="section" id="events">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">WHAT'S ON</p>
+          <h2>Upcoming events</h2>
+        </div>
+        <p class="section-note">Choose an event to start a sample registration.</p>
+      </div>
+
+      <div class="filters">
+        <label for="searchInput">Search events</label>
+        <input id="searchInput" type="search" placeholder="Try “web” or “music”">
+        <label for="categoryFilter">Category</label>
+        <select id="categoryFilter">
+          <option value="all">All categories</option>
+          <option value="Workshop">Workshop</option>
+          <option value="Tech Talk">Tech talk</option>
+          <option value="Culture">Culture</option>
+          <option value="Community">Community</option>
+        </select>
+      </div>
+
+      <p class="result-count" id="eventCount" aria-live="polite"></p>
+      <div class="event-grid" id="eventGrid"></div>
+      <p class="empty-message" id="emptyMessage" hidden>No events match your search. Try another word or category.</p>
+    </section>
+
+    <section class="about-panel" id="about">
+      <div>
+        <p class="eyebrow">ABOUT THIS PROJECT</p>
+        <h2>A simple place to discover campus activities.</h2>
+      </div>
+      <p>This mini website demonstrates HTML, CSS, and JavaScript. It includes sample event cards, search and category filters, and a registration form with basic browser-side validation.</p>
+    </section>
+
+    <section class="section registration-section" id="register">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">JOIN AN EVENT</p>
+          <h2>Sample registration</h2>
+        </div>
+      </div>
+
+      <form id="registrationForm" class="registration-form">
+        <div class="form-field">
+          <label for="studentName">Your name</label>
+          <input id="studentName" name="studentName" type="text" required maxlength="60" autocomplete="name">
+        </div>
+        <div class="form-field">
+          <label for="studentEmail">Email address</label>
+          <input id="studentEmail" name="studentEmail" type="email" required autocomplete="email">
+        </div>
+        <div class="form-field form-field-wide">
+          <label for="eventSelect">Choose an event</label>
+          <select id="eventSelect" name="eventSelect" required>
+            <option value="">Select an event</option>
+          </select>
+        </div>
+        <button class="button" type="submit">Save sample registration</button>
+      </form>
+      <p class="form-message" id="formMessage" role="status" aria-live="polite"></p>
+      <div class="storage-note">
+        <p>This is a classroom demo. Sample registrations stay in this browser on this device; they are not sent to the university.</p>
+        <button class="text-button" id="clearRegistrations" type="button">Clear saved demo registrations</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Campus Event Hub · Web Development Mini-Project</p>
+    <a href="#home">Back to top ↑</a>
+  </footer>
+</body>
+</html>
+
