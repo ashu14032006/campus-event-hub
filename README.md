@@ -1,4 +1,4 @@
-Campus Event Hub
+# Campus Event Hub
 
 Beginner-friendly Web Development mini-project built with plain HTML, CSS, and JavaScript.
 
